@@ -391,7 +391,7 @@ WinForms_TEST/
       <td>Team Leader</td>
     </tr>
     <tr>
-      <td>💻 <strong>Khaled Mohamed El-Said</strong></td>
+      <td>💻 <strong>Khaled Mohamed Elsaeed</strong></td>
       <td>Developer</td>
     </tr>
     <tr>
